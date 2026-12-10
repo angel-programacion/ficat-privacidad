@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>FICAT · Estampa del gym</title>
+<!-- Página de las estampas del gym (social.js de la app). La etiqueta NFC o el QR del gym trae
+     https://angel-programacion.github.io/ficat-privacidad/e/#CODIGO. Al acercar el iPhone se abre esta página
+     y el botón abre la app con ficat://estampa/CODIGO. El código va después de # para que no llegue a ningún servidor. -->
+<style>
+:root{--bg:#131210;--tx:#F4EFE6;--mu:#A69E92;--ln:#2C2924;--oro:linear-gradient(135deg,#FFF0A6,#F5C518 30%,#C8930A 55%,#FFD84D 75%,#B88308)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--tx);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;display:flex;align-items:center;justify-content:center}
+main{max-width:420px;width:100%;padding:40px 24px calc(40px + env(safe-area-inset-bottom));text-align:center}
+.sello{width:132px;height:132px;margin:0 auto 22px;border-radius:50%;background:var(--oro);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 40px rgba(200,147,10,.25)}
+.sello span{font:800 52px/1 Georgia,serif;color:#15130F}
+h1{font-size:28px;line-height:1.2;margin:0 0 10px}
+p{color:var(--mu);margin:0 0 22px}
+.btn{display:block;width:100%;padding:16px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;margin:0 0 12px;border:0}
+.oro{background:var(--oro);color:#15130F}
+.sec{background:transparent;color:var(--tx);border:1px solid var(--ln)}
+.cod{font:600 15px ui-monospace,Menlo,monospace;letter-spacing:.12em;color:var(--mu)}
+small{display:block;color:var(--mu);margin-top:22px;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <div class="sello" aria-hidden="true"><span>F</span></div>
+  <h1 id="t">Tu estampa del gym</h1>
+  <p id="s">Ábrela en FICAT para sumarla a tu álbum y a la competencia de tu gym.</p>
+  <a class="btn oro" id="abrir" href="#">Abrir en FICAT</a>
+  <a class="btn sec" href="https://apps.apple.com/mx/app/ficat/id6832666141">Descargar FICAT</a>
+  <div class="cod" id="c"></div>
+  <small>Se cuenta una estampa por gym al día. Necesitas estar dentro de la app con tu cuenta.</small>
+</main>
+<script>
+(function(){
+  var c=(location.hash||'').replace(/^#/,'').toUpperCase().replace(/[^A-Z2-9]/g,'').slice(0,10);
+  var a=document.getElementById('abrir');
+  if(c.length!==10){document.getElementById('t').textContent='Esta estampa no se puede leer';
+    document.getElementById('s').textContent='Acerca tu iPhone otra vez a la etiqueta del gym o escanea el código QR desde FICAT.';a.style.display='none';return;}
+  document.getElementById('c').textContent=c;
+  a.href='ficat://estampa/'+c;
+})();
+</script>
+</body>
+</html>
