@@ -2,64 +2,312 @@
 <html lang="es-MX">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FICAT · Aviso de privacidad</title>
-<style>
-:root{--bg:#FBF8F6;--tx:#1f1d1b;--mu:#6b6560;--ac:#E8452C;--ln:#e8e1db}
-@media (prefers-color-scheme:dark){:root{--bg:#141210;--tx:#f1ece7;--mu:#a59d96;--ac:#FF7A59;--ln:#2c2825}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
-main{max-width:720px;margin:0 auto;padding:48px 22px 80px}
-.marca{font-weight:700;letter-spacing:.08em;color:var(--ac);font-size:14px}
-h1{font-size:30px;line-height:1.2;margin:8px 0 6px}
-.sub{color:var(--mu);margin:0 0 28px}
-.nota{border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:0 0 32px;color:var(--mu);font-size:15px}
-h2{font-size:19px;margin:34px 0 8px}
-ul{padding-left:20px}li{margin:4px 0}
-a{color:var(--ac)}
-footer{margin-top:48px;color:var(--mu);font-size:14px;border-top:1px solid var(--ln);padding-top:16px}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aviso de privacidad · FICAT</title>
+<meta name="description" content="Aviso de privacidad integral de FICAT y de FICAT para Especialistas: qué datos usamos, para qué, con quién se comparten y cómo ejercer tus derechos ARCO.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="estilo.css">
+<!--
+  Aviso de privacidad integral de FICAT. Versión 2.0 (10 dic 2026).
+  Basado en docs/revision-legal/AVISO-PRIVACIDAD-borrador.md (agente legal-mx, 9 dic 2026) y en lo que hace el código de la rama v1.3-planes.
+  NO es asesoría legal: lo debe revisar un abogado mexicano de datos personales antes de usar el panel con pacientes reales.
+  Si cambias algo importante, sube la versión aquí y APP_CONFIG.avisoVersion en www/index.html (la app vuelve a pedir que lo acepten).
+-->
 </head>
 <body>
+<header class="barra"><div class="in">
+  <a class="logo" href="./"><i>F</i>FICAT</a>
+  <nav aria-label="Documentos legales">
+    <a href="./" aria-current="page">Privacidad</a>
+    <a href="terminos.html">Términos de uso</a>
+    <a href="especialistas.html">Para especialistas</a>
+  </nav>
+</div></header>
 <main>
-<div class="marca">FICAT</div>
-<h1>Aviso de privacidad</h1>
-<p class="sub">Última actualización: 25 de noviembre de 2026</p>
+<div class="kicker">Legal</div>
+<h1>Aviso de privacidad integral</h1>
+<p class="sub">Versión 2.0 · Última actualización: 10 de diciembre de 2026. Aplica a la app FICAT (iPhone y Android) y al sitio FICAT para Especialistas.</p>
 
-<h2>Quién es responsable de tus datos</h2>
-<p>Angel Gómez, con domicilio en Monterrey, Nuevo León, México, es responsable del tratamiento de tus datos personales en la app FICAT, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+<p class="caja"><strong>Versión provisional, en revisión legal.</strong> Este texto ya describe lo que hace FICAT hoy, pero todavía lo revisa un abogado. Si cambia, lo publicaremos aquí con la fecha nueva y te avisaremos.</p>
 
-<h2>Lo que se queda solo en tu teléfono</h2>
-<p>La mayoría de lo que registras se guarda únicamente en tu iPhone: entrenos, rutinas, medidas, hábitos, comidas, carreras y los pasos que FICAT lee de la app Salud (solo lectura; FICAT nunca escribe en Salud). <strong>Mi ciclo y el Diario nunca salen de tu teléfono</strong>: no se respaldan ni se envían a ningún servidor.</p>
-
-<h2>Lo que se guarda en nuestro servidor</h2>
+<section class="resumen" aria-labelledby="r">
+<h2 id="r">Lo más importante, en 30 segundos</h2>
 <ul>
-<li><strong>Registro</strong> (al empezar a usar la app): correo, nombre, sexo, rango de edad, objetivo y si aceptas recibir ofertas.</li>
-<li><strong>Cuenta</strong> (opcional, al entrar con Apple): los mismos datos ligados a tu cuenta, para tu respaldo.</li>
-<li><strong>Respaldo</strong> (solo si tienes cuenta): una copia de tus registros de la app para que no los pierdas si cambias de teléfono. No incluye Mi ciclo ni el Diario.</li>
-<li><strong>Ligas</strong> (solo si participas): nombre de usuario, sexo, peso corporal, gym (opcional), días que entrenas y tus mejores marcas de fuerza. Otros usuarios solo ven tu nombre de usuario y tu posición.</li>
-<li><strong>Foto del plato con IA</strong>: cuando tú decides usarla, la foto se envía para estimar las calorías y nosotros no la guardamos; Anthropic la procesa solo para darte el resultado y no la usa para entrenar sus modelos. Solo se registra cuántas fotos usaste cada día.</li>
-<li><strong>FICAT Pro</strong>: las compras y suscripciones las cobra Apple. Nosotros no recibimos tu tarjeta ni tus datos de pago; solo sabemos si tienes Pro activo.</li>
+<li><strong>No vendemos tus datos.</strong> FICAT no tiene anuncios ni herramientas de rastreo de otras empresas.</li>
+<li><strong>Mi ciclo, tu diario y tus fotos de progreso nunca salen de tu teléfono.</strong></li>
+<li>Tu especialista solo ve lo que tú aceptas compartir, y te puedes desvincular cuando quieras.</li>
+<li>Nunca usamos datos de salud para publicidad.</li>
+<li>Puedes borrar tu cuenta desde la app en cualquier momento.</li>
 </ul>
-<p><strong>Enfócate (bloqueo de apps):</strong> las apps que eliges bloquear se guardan solo en tu iPhone, mediante las herramientas de Tiempo en pantalla de Apple. FICAT no puede ver cuáles son.</p>
+</section>
 
-<h2>Para qué usamos tus datos</h2>
-<p><strong>Finalidades necesarias:</strong> crear y mantener tu cuenta, respaldar tus registros, hacer funcionar las ligas, analizar la foto que tú envías y atenderte si nos escribes.</p>
-<p><strong>Finalidad secundaria (puedes negarte):</strong> enviarte ofertas y novedades por correo. Puedes desmarcarlo en la app o pedirlo por WhatsApp en cualquier momento. Nunca usamos tus datos de salud para publicidad ni enviamos ofertas a menores de edad.</p>
+<nav class="indice" aria-label="Contenido">
+<b>Contenido</b>
+<ol>
+<li><a href="#responsable">Quién es responsable</a></li>
+<li><a href="#datos">Qué datos usamos</a></li>
+<li><a href="#telefono">Lo que nunca sale de tu teléfono</a></li>
+<li><a href="#finalidades">Para qué los usamos</a></li>
+<li><a href="#donde">Dónde se guardan</a></li>
+<li><a href="#foto">Foto del plato</a></li>
+<li><a href="#especialista">Mi plan con tu especialista</a></li>
+<li><a href="#pros">Si eres especialista</a></li>
+<li><a href="#ligas">Ligas</a></li>
+<li><a href="#compartir">Con quién se comparten</a></li>
+<li><a href="#menores">Menores de edad</a></li>
+<li><a href="#plazos">Cuánto tiempo los guardamos</a></li>
+<li><a href="#borrar">Borrar tu cuenta</a></li>
+<li><a href="#arco">Tus derechos ARCO</a></li>
+<li><a href="#cookies">Cookies y tecnologías</a></li>
+<li><a href="#seguridad">Seguridad</a></li>
+<li><a href="#cambios">Cambios a este aviso</a></li>
+</ol>
+</nav>
 
-<h2>Con quién se comparten</h2>
-<p>No vendemos tus datos. Solo los manejan los proveedores que hacen funcionar la app, por cuenta nuestra: Supabase (servidor y base de datos), Anthropic (análisis de la foto del plato, solo cuando tú la usas) y Apple (inicio de sesión y distribución de la app). La app no tiene anuncios ni rastreadores.</p>
+<h2 id="responsable">1. Quién es responsable de tus datos</h2>
+<p><strong>José Ángel Gómez Rivas</strong>, persona física que opera FICAT (en este aviso, "FICAT", "nosotros"), es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), publicada en el Diario Oficial de la Federación el 20 de marzo de 2025.</p>
+<ul>
+<li><strong>Domicilio para oír y recibir notificaciones:</strong> Av. Lázaro Cárdenas 2424, Trébol Park, piso 2, local 26, Col. Valle Oriente, San Pedro Garza García, Nuevo León, C.P. 66260, México.</li>
+<li><strong>Contacto para privacidad y derechos ARCO:</strong> WhatsApp <a href="https://wa.me/528261594377">+52 826 159 4377</a>, con el mensaje "Privacidad". También está en la app, en Cuenta › Acerca de FICAT.</li>
+</ul>
 
-<h2>Tus derechos</h2>
-<p>Puedes acceder, rectificar, cancelar u oponerte al uso de tus datos (derechos ARCO), así como revocar tu consentimiento. Desde la app puedes borrar tu cuenta y todos sus datos del servidor (Cuenta → Borrar mi cuenta) y borrar los datos del teléfono. También puedes pedirlo por WhatsApp al <a href="https://wa.me/528261594377">+52 826 159 4377</a>; te responderemos en un plazo máximo de 20 días hábiles.</p>
+<h2 id="datos">2. Qué datos usamos</h2>
+<h3>2.1 Al empezar a usar la app</h3>
+<ul>
+<li>Nombre o apodo y, si quieres, tu correo electrónico (es opcional).</li>
+<li>Sexo (hombre o mujer) y rango de edad.</li>
+<li>Objetivo, estatura, peso actual y peso meta.</li>
+<li>Deportes que practicas, días de entrenamiento por semana y unidad (kg o lb).</li>
+<li>Los hábitos que eliges y el estilo visual de la app.</li>
+</ul>
+<h3>2.2 Tu cuenta (si entras con Apple o Google)</h3>
+<p>Lo que esa empresa nos comparte para identificarte: un identificador de usuario, tu correo (o el correo privado que crea Apple) y, si lo permites, tu nombre. Nunca recibimos tu contraseña de Apple ni de Google.</p>
+<h3>2.3 Lo que registras en la app</h3>
+<p>Entrenos (ejercicios, pesos, repeticiones, series y récords), rutinas, hábitos, metas, calendario, recordatorios, comidas y calorías, medidas corporales, logros y pasos que escribas a mano.</p>
+<h3>2.4 Carreras con GPS</h3>
+<p>Si usas Carrera u otra actividad con GPS y das permiso de ubicación, la app guarda la ruta (puntos en el mapa), la distancia, el tiempo y el ritmo. Durante la actividad la ubicación se puede usar en segundo plano para no cortar la ruta. No usamos tu ubicación para nada más.</p>
+<h3>2.5 Datos sensibles (pueden revelar algo de tu salud)</h3>
+<p>La ley considera <strong>sensibles</strong> los datos que revelan tu estado de salud. En FICAT pueden serlo:</p>
+<ul>
+<li>Peso, estatura, medidas, porcentaje de grasa y las comidas que registras.</li>
+<li>Lo que FICAT <strong>lee</strong> de Salud del iPhone, solo si das permiso: pasos, horas de sueño y ritmo cardiaco en reposo. FICAT nunca escribe en Salud.</li>
+<li>Mi ciclo (función de bienestar, no médica): periodos, síntomas, método anticonceptivo y situaciones como embarazo o lactancia.</li>
+<li>Tu diario privado.</li>
+<li>Lo que compartes con tu especialista (sección 7): plan de alimentación, citas, mensajes, medidas, cuestionarios, alergias y restricciones, y lo que marcas que comiste.</li>
+<li>La foto del plato (sección 6).</li>
+</ul>
+<p>Te pedimos tu <strong>consentimiento expreso</strong> antes de tratar datos sensibles: al aceptar este aviso en la app con el botón "He leído y acepto" (para tu perfil y, si creas cuenta, tu respaldo), al conectar FICAT con Salud del iPhone, al activar Mi ciclo, al usar la foto del plato y al vincularte con un especialista. Sin ese permiso, esas funciones no se activan y el resto de la app sigue funcionando.</p>
+<h3>2.6 Ligas (opcional)</h3>
+<p>Si te unes: el nombre de usuario que eliges, sexo y peso corporal (para calcular tu nivel de fuerza de forma justa), tu gym (opcional), tu meta semanal, las series de tus entrenos del día y tus mejores marcas, amigos, bloqueos y reportes. Si pides verificar una marca, el video que nos mandes por WhatsApp.</p>
+<h3>2.7 Contacto y soporte</h3>
+<p>Si nos escribes por WhatsApp: tu número y lo que nos compartas.</p>
+<h3>2.8 Datos técnicos</h3>
+<p>Cuando la app o el sitio se conectan a nuestro servidor, el proveedor registra datos técnicos como la dirección IP, la fecha y la hora, por seguridad y para que el servicio funcione. No usamos identificadores de publicidad.</p>
+<h3>2.9 Compras</h3>
+<p>FICAT Pro lo cobran Apple (App Store) o Google (Google Play). No recibimos los datos de tu tarjeta: solo la confirmación de si tienes Pro activo.</p>
+<h3>2.10 Datos que no pedimos</h3>
+<p>No pedimos ideas religiosas ni políticas, origen étnico, datos genéticos ni datos financieros de usuarios de la app. Face ID o tu huella los revisa tu teléfono: FICAT no los recibe, solo recibe un "sí" o un "no".</p>
 
-<h2>Edad mínima</h2>
-<p>FICAT es solo para mayores de 18 años.</p>
+<h2 id="telefono">3. Lo que nunca sale de tu teléfono</h2>
+<ul>
+<li><strong>Mi ciclo</strong> y sus logros.</li>
+<li>Tu <strong>diario privado</strong>.</li>
+<li>Tus <strong>fotos de progreso</strong> y tu foto de perfil.</li>
+<li>Las reglas de <strong>Enfócate</strong> (las apps que eliges bloquear, que maneja Tiempo en pantalla de Apple; FICAT no puede ver cuáles son).</li>
+<li>Lo que FICAT lee de <strong>Salud del iPhone</strong>, salvo el resumen que tú decidas compartir con tu especialista (sección 7.4).</li>
+</ul>
+<p>Nada de esto va a tu respaldo ni a nuestro servidor, y nadie de FICAT lo puede ver. Si borras la app o tocas "Borrar todos mis datos", desaparece y no lo podemos recuperar. Mi ciclo y el diario se pueden proteger con un código o con Face ID.</p>
 
-<h2>Cambios a este aviso</h2>
-<p>Si cambia este aviso, lo publicaremos en esta misma página y te avisaremos dentro de la app.</p>
+<h2 id="finalidades">4. Para qué usamos tus datos</h2>
+<h3>4.1 Finalidades necesarias (sin ellas FICAT no funciona)</h3>
+<ol>
+<li>Crear tu perfil y mostrarte tu progreso, rachas, logros, gráficas y resúmenes.</li>
+<li>Calcular tu meta de calorías y de entreno, y sugerirte una rutina.</li>
+<li>Mandarte los recordatorios que tú activas (los programa tu propio teléfono).</li>
+<li>Si creas cuenta: identificarte y guardar un respaldo de tu progreso para que lo recuperes si cambias de teléfono.</li>
+<li>Darte las funciones que activas: ligas, foto del plato, Mi plan con tu especialista y FICAT Pro.</li>
+<li>Hacer funcionar FICAT para Especialistas (sección 8).</li>
+<li>Atender tus dudas, reportes y solicitudes de privacidad.</li>
+<li>Cuidar la seguridad del servicio: límites de uso, evitar trampas en las ligas y revisar reportes de contenido inapropiado.</li>
+<li>Cumplir obligaciones legales y atender requerimientos de autoridades.</li>
+</ol>
+<h3>4.2 Finalidades secundarias (puedes negarte y la app sigue igual)</h3>
+<ol>
+<li>Mandarte por correo ofertas, novedades y consejos de FICAT.</li>
+<li>Hacer estadísticas generales (por ejemplo, cuántas personas usan FICAT por sexo, rango de edad y objetivo), sin tu nombre ni tu correo, para mejorar la app.</li>
+</ol>
+<p><strong>Cómo negarte:</strong> desmarca la casilla de ofertas al registrarte, apágalas después en Cuenta › Privacidad y datos, o escríbenos por WhatsApp. Negarte no te quita ninguna función.</p>
+<p><strong>Nunca</strong> usamos datos de salud (Salud del iPhone, Mi ciclo, medidas, planes de tu especialista, foto del plato) para publicidad ni para ofertas, y no mandamos ofertas a menores de edad.</p>
 
-<footer>FICAT · Monterrey, Nuevo León, México</footer>
+<h2 id="donde">5. Dónde se guardan tus datos</h2>
+<ul>
+<li><strong>Sin cuenta:</strong> casi todo vive en tu teléfono. Lo único que se manda a nuestro servidor, una vez al terminar la bienvenida, es tu sexo, rango de edad y objetivo, para estadísticas sin nombre (sección 4.2). Tu nombre y correo solo se guardan si aceptas recibir ofertas. Puedes pedir que borremos ese registro por WhatsApp.</li>
+<li><strong>Con cuenta:</strong> además guardamos tu perfil y un <strong>respaldo</strong> de lo que registras: peso, medidas, comidas, entrenos, hábitos, calendario y las rutas de tus carreras con GPS. El respaldo no incluye nada de la sección 3.</li>
+<li><strong>Ligas, foto del plato y especialistas:</strong> se usan en el servidor como explican las secciones 6 a 9.</li>
+</ul>
+<p>Nuestro servidor está con Supabase, en Estados Unidos (región de Oregón).</p>
+
+<h2 id="foto">6. Foto del plato (FICAT Pro)</h2>
+<ul>
+<li>Para estimar las calorías, la foto viaja cifrada a nuestro servidor y de ahí a <strong>Anthropic, PBC</strong> (Estados Unidos), la empresa de la inteligencia artificial que la analiza.</li>
+<li><strong>FICAT no guarda la foto:</strong> se analiza y se descarta. Anthropic la procesa como nuestro proveedor, no la usa para entrenar sus modelos y solo la conserva el tiempo que sus políticas para empresas indican.</li>
+<li>Solo guardamos cuántas fotos usaste cada día, para el límite diario.</li>
+<li>El resultado es aproximado y lo puedes corregir. Te pedimos permiso antes de la primera foto. No subas fotos de personas.</li>
+</ul>
+
+<h2 id="especialista">7. Mi plan con tu especialista</h2>
+<h3>7.1 Cómo funciona</h3>
+<p>Tú decides si te vinculas con una persona profesional (nutrición, medicina, fisioterapia, psicología, entrenamiento u otra) que use FICAT para Especialistas. Para hacerlo generas un código y aceptas, en una pantalla aparte y sin casillas marcadas, el consentimiento que explica qué podrá ver y hacer. Ese paso es tu consentimiento expreso para compartir datos sensibles con esa persona. Guardamos la fecha, la hora y la versión del texto que aceptaste.</p>
+<h3>7.2 Qué puede ver y hacer tu especialista</h3>
+<ul>
+<li>Ver el nombre que eliges compartir.</li>
+<li>Agendar citas y ver si las confirmas.</li>
+<li>Escribirte y leer tus mensajes en FICAT.</li>
+<li>Registrar tus medidas (peso, circunferencias, pliegues y porcentaje de grasa).</li>
+<li>Mandarte cuestionarios y ver tus respuestas.</li>
+<li>Sugerirte hábitos generales.</li>
+<li>Registrar tus alergias, intolerancias y alimentos que no te gustan.</li>
+<li>Ver la última fecha en que abriste tu plan.</li>
+<li><strong>Solo nutrición o medicina:</strong> subir tu plan de alimentación y ver lo que marcas que comiste.</li>
+</ul>
+<h3>7.3 Qué no ve tu especialista</h3>
+<p>Tus entrenos, hábitos, pasos, sueño, Mi ciclo ni tu diario (salvo lo que actives en 7.4), ni si te atienden otras personas profesionales (salvo que tú lo actives).</p>
+<h3>7.4 Permisos aparte (vienen apagados)</h3>
+<ul>
+<li><strong>Compartir mi resumen de actividad:</strong> días entrenados, pasos y horas de sueño promedio de 14 días (pueden venir de Salud del iPhone) y racha de hábitos. Nunca el detalle, Mi ciclo ni el diario. Si lo apagas, se borra lo que ya se había subido.</li>
+<li><strong>Que mis otros especialistas sepan que me atiende [profesión]:</strong> solo ven el nombre de la profesión.</li>
+</ul>
+<h3>7.5 Quién responde por qué</h3>
+<ul>
+<li><strong>FICAT</strong> responde por guardar y proteger estos datos en su servidor y por compartirlos con tu especialista solo como aceptaste.</li>
+<li><strong>Tu especialista</strong> recibe tus datos como responsable independiente: responde por sus indicaciones, por su propio aviso de privacidad y por lo que haga fuera de FICAT (consultas, cobros, otros medios).</li>
+<li>FICAT no da consulta, no receta y no da indicaciones sobre medicamentos.</li>
+<li>Junto al nombre de tu especialista verás si FICAT verificó su cédula. Si no, la puedes consultar en el Registro Nacional de Profesionistas de la SEP.</li>
+<li>Los mensajes no son atención médica y tu especialista puede no contestar al momento. Para una urgencia, llama al <strong>911</strong>. En psicología verás siempre la Línea de la Vida: <strong>800 911 2000</strong>.</li>
+<li>FICAT solo lee un mensaje si alguien lo reporta, para revisarlo.</li>
+</ul>
+<h3>7.6 Si te desvinculas</h3>
+<p>Se borra de nuestro servidor y de tu teléfono lo que compartían por la app: plan, versiones, citas, mensajes, medidas, cuestionarios, hábitos sugeridos, marcas y tu resumen. Excepciones:</p>
+<ol type="a">
+<li>La <strong>ficha y las notas profesionales</strong> que tu especialista haya hecho en su expediente se quedan con esa persona, porque la norma de expediente clínico (NOM-004-SSA3-2012) le pide conservarlas. Para corregirlas o borrarlas, pídeselo a tu especialista.</li>
+<li>Si alguien reportó un mensaje, guardamos una copia hasta 12 meses después de revisarlo.</li>
+<li>El registro de vinculación y de permisos (fecha, hora y versión que aceptaste) se guarda hasta 5 años después de terminar el vínculo, como prueba de tu consentimiento.</li>
+</ol>
+<h3>7.7 Pacientes que no usan la app</h3>
+<p>Un especialista puede llevar en FICAT para Especialistas la ficha y el expediente de pacientes que no tienen la app y entregarles su plan en PDF. En ese caso <strong>el especialista es el responsable</strong> de esos datos y FICAT solo los guarda por su cuenta, como <strong>encargado</strong>, sin usarlos para nada más. Si eres uno de esos pacientes, ejerce tus derechos con tu especialista; si nos escribes, le pasaremos tu solicitud.</p>
+
+<h2 id="pros">8. Si eres especialista</h2>
+<p>Si creas una cuenta en FICAT para Especialistas, tratamos estos datos tuyos:</p>
+<ul>
+<li>Correo y contraseña (la contraseña se guarda cifrada y nadie la puede leer).</li>
+<li>Nombre como te verán tus pacientes, profesión y, si la das, cédula profesional, nivel e institución. Si la das, la revisamos en el Registro Nacional de Profesionistas de la SEP y guardamos la fecha y el resultado de la revisión.</li>
+<li>Si entras con un correo de universidad, lo usamos para darte el plan de estudiante. Si no tienes uno, la credencial o el comprobante de inscripción que nos mandes, solo para revisarlo; lo borramos al terminar la revisión.</li>
+<li>Tu plan contratado y el historial de pagos. El cobro lo hacen Stripe (tarjeta) o Mercado Pago: FICAT no recibe ni guarda los datos completos de tu tarjeta.</li>
+<li>La verificación en dos pasos, si la activas, y un registro de accesos (quién abrió o cambió qué y cuándo).</li>
+</ul>
+<p><strong>Para qué:</strong> crear y mantener tu cuenta, hacer funcionar el panel, verificar tu cédula y mostrar a tus pacientes si está verificada, cobrar tu plan y emitir comprobantes, proteger las cuentas y atenderte. Como finalidad secundaria (puedes negarte por WhatsApp sin perder nada), avisarte de funciones nuevas y capacitaciones.</p>
+<p>Sobre los datos de tus pacientes, FICAT actúa como se explica en las secciones 7.5 y 7.7 y en los <a href="especialistas.html">Términos para especialistas</a>, donde están las obligaciones de FICAT como encargado.</p>
+
+<h2 id="ligas">9. Ligas: qué ven otras personas</h2>
+<p>Si te unes a las ligas, otros usuarios ven tu nombre de usuario, tu posición, días entrenados contra tu meta, series, récords de la semana, puntos, tu rango de fuerza y si una marca está verificada. Tus amigos ven tu división y tus puntos. En la tabla de gyms aparece el nombre del gym que escribas, con los totales del grupo.</p>
+<p><strong>Nunca</strong> mostramos tu nombre real, tu correo, tu foto ni tu peso corporal. Puedes reportar o bloquear a otras personas; revisamos los reportes en un máximo de 24 horas.</p>
+
+<h2 id="compartir">10. Con quién compartimos tus datos</h2>
+<h3>10.1 Proveedores que trabajan por nuestra cuenta (encargados)</h3>
+<p>Solo usan los datos para darnos su servicio, con medidas de seguridad y sin usarlos para otra cosa:</p>
+<table>
+<thead><tr><th>Proveedor</th><th>Para qué</th><th>Dónde</th></tr></thead>
+<tbody>
+<tr><td>Supabase, Inc.</td><td>Servidor y base de datos: cuentas, respaldo, ligas, planes con especialistas y la función de la foto</td><td>Estados Unidos (Oregón)</td></tr>
+<tr><td>Anthropic, PBC</td><td>Analizar la foto del plato</td><td>Estados Unidos</td></tr>
+<tr><td>Cloudflare, Inc.</td><td>Alojar el sitio FICAT para Especialistas</td><td>Red mundial</td></tr>
+<tr><td>GitHub, Inc.</td><td>Alojar este aviso y las fotos de las recetas</td><td>Estados Unidos</td></tr>
+<tr><td>Stripe y Mercado Pago</td><td>Cobrar los planes de especialistas</td><td>Estados Unidos y México</td></tr>
+</tbody>
+</table>
+<h3>10.2 Empresas con las que interactúas directamente</h3>
+<p>Tratan tus datos con sus propios avisos de privacidad: Apple (inicio de sesión, App Store y Salud del iPhone), Google (inicio de sesión y Google Play) y WhatsApp (si nos escribes o nos mandas un video para verificar una marca).</p>
+<h3>10.3 Transferencias</h3>
+<ul>
+<li><strong>A tu especialista</strong>, solo si te vinculas y con tu consentimiento expreso (sección 7).</li>
+<li><strong>A autoridades</strong>, cuando una ley o una orden lo exija, y en los demás casos que la LFPDPPP permite sin tu consentimiento.</li>
+</ul>
+<p>Algunos proveedores están fuera de México; en todos los casos les pedimos el mismo nivel de protección que da la ley mexicana. <strong>No vendemos, rentamos ni intercambiamos tus datos personales.</strong></p>
+
+<h2 id="menores">11. Personas menores de edad</h2>
+<ul>
+<li>La app FICAT es solo para mayores de 18 años. Si en la bienvenida eliges "Menor de 18", no puedes continuar. Si sabemos que una persona menor de edad nos dio sus datos, los borramos.</li>
+<li>En FICAT para Especialistas, un especialista puede atender a menores. Su plan <strong>solo</strong> se entrega en PDF, nunca en la app. Esos datos los trata el especialista como responsable, con el consentimiento de madre, padre o tutor, y FICAT solo los guarda por su cuenta (sección 7.7).</li>
+</ul>
+
+<h2 id="plazos">12. Cuánto tiempo guardamos tus datos</h2>
+<table>
+<thead><tr><th>Dato</th><th>Plazo</th></tr></thead>
+<tbody>
+<tr><td>Lo que vive en tu teléfono</td><td>Hasta que lo borres o borres la app</td></tr>
+<tr><td>Perfil y respaldo (con cuenta)</td><td>Mientras tengas cuenta; se borran al borrar tu cuenta</td></tr>
+<tr><td>Registro de la bienvenida (sin cuenta)</td><td>24 meses o hasta que pidas la baja</td></tr>
+<tr><td>Ligas</td><td>Mientras tengas cuenta</td></tr>
+<tr><td>Reportes y mensajes reportados</td><td>12 meses desde su revisión</td></tr>
+<tr><td>Plan, citas, mensajes y demás con tu especialista</td><td>Mientras estés vinculado</td></tr>
+<tr><td>Lo que marcas que comiste y registro de aperturas del plan</td><td>12 meses</td></tr>
+<tr><td>Prueba de tu consentimiento con un especialista</td><td>5 años después de terminar el vínculo</td></tr>
+<tr><td>Conteo de fotos del plato</td><td>90 días</td></tr>
+<tr><td>Conversaciones por WhatsApp</td><td>12 meses desde el último mensaje</td></tr>
+<tr><td>Cuenta de especialista</td><td>Mientras esté activa; al cerrarla te damos 30 días para descargar tus datos y después se borran</td></tr>
+<tr><td>Comprobantes de pago de especialistas</td><td>5 años, porque las leyes fiscales lo piden</td></tr>
+<tr><td>Expedientes que lleva un especialista</td><td>Lo que decida el especialista conforme a su norma, hasta que los borre</td></tr>
+</tbody>
+</table>
+<p>Al terminar el plazo borramos los datos o los dejamos sin nombre, salvo que una ley nos pida conservarlos.</p>
+
+<h2 id="borrar">13. Borrar tu cuenta y tus datos</h2>
+<ul>
+<li><strong>Borrar mi cuenta:</strong> en Cuenta › Privacidad y datos › Borrar mi cuenta. Se borran de nuestro servidor tu cuenta, perfil, respaldo, ligas y lo compartido con tus especialistas, con las excepciones de la sección 7.6.</li>
+<li><strong>Borrar todos mis datos:</strong> borra lo que hay en tu teléfono.</li>
+<li>El registro de la bienvenida sin cuenta se borra si nos lo pides por WhatsApp.</li>
+</ul>
+
+<h2 id="arco">14. Tus derechos ARCO y cómo retirar tu consentimiento</h2>
+<p>Tienes derecho a <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong> si están mal, <strong>cancelarlos</strong> (que los borremos) y <strong>oponerte</strong> a que los usemos para ciertas finalidades. También puedes <strong>retirar tu consentimiento</strong> o <strong>limitar</strong> el uso de tus datos.</p>
+<h3>Cómo hacerlo</h3>
+<ol>
+<li>Escríbenos por WhatsApp al <a href="https://wa.me/528261594377">+52 826 159 4377</a> con:
+  <ul>
+  <li>tu nombre y un medio para responderte;</li>
+  <li>para confirmar que eres tú, basta con escribir desde el número o la cuenta con la que usas FICAT. Solo si no se puede, te pediremos ver una identificación oficial (o la de tu representante, con carta poder), sin que tengas que mandarnos copia;</li>
+  <li>qué derecho quieres ejercer y sobre qué datos;</li>
+  <li>si tienes cuenta, con qué entras (Apple, Google o correo).</li>
+  </ul></li>
+<li>Te respondemos en máximo <strong>20 días hábiles</strong>. Si procede, lo cumplimos en los <strong>15 días hábiles</strong> siguientes. Cada plazo se puede ampliar una vez si hay causa justificada, y te avisaremos.</li>
+<li>Es <strong>gratis</strong>. Solo cobraríamos el envío o las copias si pides algo en papel.</li>
+</ol>
+<h3>Atajos en la app (sin trámite)</h3>
+<ul>
+<li>Corregir tu perfil: Cuenta › Información de la cuenta.</li>
+<li>Apagar ofertas: Cuenta › Privacidad y datos.</li>
+<li>Desvincularte de tu especialista.</li>
+<li>Quitar los permisos de Salud, ubicación, cámara y notificaciones: en los Ajustes de tu teléfono.</li>
+<li>Borrar tu cuenta.</li>
+</ul>
+<p>Retirar tu consentimiento no tiene efectos hacia atrás y algunas funciones pueden dejar de funcionar. Si crees que no atendimos bien tu solicitud, puedes acudir a la autoridad de protección de datos personales, la <strong>Secretaría Anticorrupción y Buen Gobierno</strong>.</p>
+
+<h2 id="cookies">15. Cookies y otras tecnologías</h2>
+<ul>
+<li>No usamos cookies de publicidad, herramientas de analítica o rastreo de otras empresas, ni identificadores de publicidad.</li>
+<li>La app guarda tu información en la memoria interna de tu teléfono para funcionar sin internet.</li>
+<li>FICAT para Especialistas usa el almacenamiento del navegador para mantener tu sesión (se cierra a los 30 minutos sin uso) y, en "Probar sin cuenta", para guardar hasta 3 borradores sin el nombre del paciente, solo en ese navegador.</li>
+<li>Esta página no usa cookies.</li>
+</ul>
+
+<h2 id="seguridad">16. Seguridad</h2>
+<p>Conexiones cifradas; cada persona solo puede leer sus propios datos en el servidor; límites contra abuso; el código de Mi ciclo y del diario se guarda cifrado; la clave de la inteligencia artificial nunca va dentro de la app; verificación en dos pasos opcional para especialistas; cierre de sesión automático en el panel; registro de accesos y revisión manual de reportes.</p>
+<p>Ningún sistema es 100 % seguro. Si ocurre una vulneración que afecte de forma importante tus derechos, te avisaremos sin demora para que puedas protegerte.</p>
+
+<h2 id="cambios">17. Cambios a este aviso</h2>
+<p>Si cambiamos este aviso, lo publicaremos en esta página y en la app (Cuenta › Privacidad y datos › Aviso de privacidad) con la fecha nueva. Si el cambio es importante, por ejemplo una finalidad nueva o un nuevo tipo de dato sensible, te lo avisaremos dentro de la app y, cuando la ley lo pida, te volveremos a pedir tu consentimiento.</p>
+
+<footer>FICAT · San Pedro Garza García y Monterrey, Nuevo León, México · <a href="terminos.html">Términos de uso</a> · <a href="especialistas.html">Términos para especialistas</a> · <a href="https://wa.me/528261594377">WhatsApp</a></footer>
 </main>
 </body>
 </html>
