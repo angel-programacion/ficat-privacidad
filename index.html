@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="estilo.css">
 <!--
-  Aviso de privacidad integral de FICAT. Versión 2.0 (10 dic 2026).
+  Aviso de privacidad integral de FICAT. Versión 2.2 (10 dic 2026).
   Basado en docs/revision-legal/AVISO-PRIVACIDAD-borrador.md (agente legal-mx, 9 dic 2026) y en lo que hace el código de la rama v1.3-planes.
   NO es asesoría legal: lo debe revisar un abogado mexicano de datos personales antes de usar el panel con pacientes reales.
   Si cambias algo importante, sube la versión aquí y APP_CONFIG.avisoVersion en www/index.html (la app vuelve a pedir que lo acepten).
@@ -26,7 +26,7 @@
 <main>
 <div class="kicker">Legal</div>
 <h1>Aviso de privacidad integral</h1>
-<p class="sub">Versión 2.0 · Última actualización: 10 de diciembre de 2026. Aplica a la app FICAT (iPhone y Android) y al sitio FICAT para Especialistas.</p>
+<p class="sub">Versión 2.2 · Última actualización: 10 de diciembre de 2026. Aplica a la app FICAT (iPhone y Android) y al sitio FICAT para Especialistas.</p>
 
 <p class="caja"><strong>Versión provisional, en revisión legal.</strong> Este texto ya describe lo que hace FICAT hoy, pero todavía lo revisa un abogado. Si cambia, lo publicaremos aquí con la fecha nueva y te avisaremos.</p>
 
@@ -34,7 +34,8 @@
 <h2 id="r">Lo más importante, en 30 segundos</h2>
 <ul>
 <li><strong>No vendemos tus datos.</strong> FICAT no tiene anuncios ni herramientas de rastreo de otras empresas.</li>
-<li><strong>Mi ciclo, tu diario y tus fotos de progreso nunca salen de tu teléfono.</strong></li>
+<li><strong>Mi ciclo y tu diario nunca salen de tu teléfono.</strong> Tus fotos de progreso tampoco, salvo la foto que tú decidas mandarle a tu especialista en tu check-in semanal.</li>
+<li>La foto del plato y el asistente con inteligencia artificial del panel para especialistas usan un proveedor en Estados Unidos (secciones 6 y 8). No se guarda lo que se analiza.</li>
 <li>Tu especialista solo ve lo que tú aceptas compartir, y te puedes desvincular cuando quieras.</li>
 <li>Nunca usamos datos de salud para publicidad.</li>
 <li>Puedes borrar tu cuenta desde la app en cualquier momento.</li>
@@ -112,7 +113,7 @@
 <ul>
 <li><strong>Mi ciclo</strong> y sus logros.</li>
 <li>Tu <strong>diario privado</strong>.</li>
-<li>Tus <strong>fotos de progreso</strong> y tu foto de perfil.</li>
+<li>Tus <strong>fotos de progreso</strong> (salvo la que tú decidas mandar en tu check-in semanal, sección 7.4) y tu foto de perfil.</li>
 <li>Las reglas de <strong>Enfócate</strong> (las apps que eliges bloquear, que maneja Tiempo en pantalla de Apple; FICAT no puede ver cuáles son).</li>
 <li>Lo que FICAT lee de <strong>Salud del iPhone</strong>, salvo el resumen que tú decidas compartir con tu especialista (sección 7.4).</li>
 </ul>
@@ -176,6 +177,8 @@
 <ul>
 <li><strong>Compartir mi resumen de actividad:</strong> días entrenados, pasos y horas de sueño promedio de 14 días (pueden venir de Salud del iPhone) y racha de hábitos. Nunca el detalle, Mi ciclo ni el diario. Si lo apagas, se borra lo que ya se había subido.</li>
 <li><strong>Que mis otros especialistas sepan que me atiende [profesión]:</strong> solo ven el nombre de la profesión.</li>
+<li><strong>Check-in semanal:</strong> si lo activas, tu especialista ve tu peso de la semana, cómo te sentiste y, solo si tú la agregas, una foto de progreso. La foto se guarda en nuestro servidor para tu especialista (se conservan las últimas 8 y la primera) y se borra si apagas el check-in o te desvinculas.</li>
+<li><strong>Modo pelea:</strong> si tú lo compartes, tu especialista ve la fecha de tu pesaje, tu meta y los pesos que registras para llegar.</li>
 </ul>
 <h3>7.5 Quién responde por qué</h3>
 <ul>
@@ -204,6 +207,7 @@
 <li>Si entras con un correo de universidad, lo usamos para darte el plan de estudiante. Si no tienes uno, la credencial o el comprobante de inscripción que nos mandes, solo para revisarlo; lo borramos al terminar la revisión.</li>
 <li>Tu plan contratado y el historial de pagos. El cobro lo hacen Stripe (tarjeta) o Mercado Pago: FICAT no recibe ni guarda los datos completos de tu tarjeta.</li>
 <li>La verificación en dos pasos, si la activas, y un registro de accesos (quién abrió o cambió qué y cuándo).</li>
+<li><strong>Asistente con inteligencia artificial (si lo usas):</strong> el texto que escribes para armar un plan, ajustar un menú, escribir una receta o hacer una pregunta, junto con los datos del plan abierto (meta, equivalentes, menú y restricciones), viaja cifrado a nuestro servidor y de ahí a Anthropic, PBC (Estados Unidos) para que la IA te conteste. Antes de mandarlo, el panel quita el nombre del paciente; aun así, <strong>no escribas datos que identifiquen a tu paciente</strong>. No guardamos lo que escribes ni lo que contesta la IA: solo cuántas veces la usaste al día, para el límite. Lo que arma la IA es un borrador que tú revisas.</li>
 </ul>
 <p><strong>Para qué:</strong> crear y mantener tu cuenta, hacer funcionar el panel, verificar tu cédula y mostrar a tus pacientes si está verificada, cobrar tu plan y emitir comprobantes, proteger las cuentas y atenderte. Como finalidad secundaria (puedes negarte por WhatsApp sin perder nada), avisarte de funciones nuevas y capacitaciones.</p>
 <p>Sobre los datos de tus pacientes, FICAT actúa como se explica en las secciones 7.5 y 7.7 y en los <a href="especialistas.html">Términos para especialistas</a>, donde están las obligaciones de FICAT como encargado.</p>
@@ -219,7 +223,7 @@
 <thead><tr><th>Proveedor</th><th>Para qué</th><th>Dónde</th></tr></thead>
 <tbody>
 <tr><td>Supabase, Inc.</td><td>Servidor y base de datos: cuentas, respaldo, ligas, planes con especialistas y la función de la foto</td><td>Estados Unidos (Oregón)</td></tr>
-<tr><td>Anthropic, PBC</td><td>Analizar la foto del plato</td><td>Estados Unidos</td></tr>
+<tr><td>Anthropic, PBC</td><td>Analizar la foto del plato y el asistente con IA del panel para especialistas</td><td>Estados Unidos</td></tr>
 <tr><td>Cloudflare, Inc.</td><td>Alojar el sitio FICAT para Especialistas</td><td>Red mundial</td></tr>
 <tr><td>GitHub, Inc.</td><td>Alojar este aviso y las fotos de las recetas</td><td>Estados Unidos</td></tr>
 <tr><td>Stripe y Mercado Pago</td><td>Cobrar los planes de especialistas</td><td>Estados Unidos y México</td></tr>
