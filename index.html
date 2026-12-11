@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="estilo.css">
 <!--
-  Aviso de privacidad integral de FICAT. Versión 2.0 (10 dic 2026).
+  Aviso de privacidad integral de FICAT. Versión 2.1 (11 dic 2026).
   Basado en docs/revision-legal/AVISO-PRIVACIDAD-borrador.md (agente legal-mx, 9 dic 2026) y en lo que hace el código de la rama v1.3-planes.
   NO es asesoría legal: lo debe revisar un abogado mexicano de datos personales antes de usar el panel con pacientes reales.
   Si cambias algo importante, sube la versión aquí y APP_CONFIG.avisoVersion en www/index.html (la app vuelve a pedir que lo acepten).
@@ -26,7 +26,7 @@
 <main>
 <div class="kicker">Legal</div>
 <h1>Aviso de privacidad integral</h1>
-<p class="sub">Versión 2.0 · Última actualización: 10 de diciembre de 2026. Aplica a la app FICAT (iPhone y Android) y al sitio FICAT para Especialistas.</p>
+<p class="sub">Versión 2.1 · Última actualización: 11 de diciembre de 2026. Aplica a la app FICAT (iPhone y Android) y al sitio FICAT para Especialistas.</p>
 
 <p class="caja"><strong>Versión provisional, en revisión legal.</strong> Este texto ya describe lo que hace FICAT hoy, pero todavía lo revisa un abogado. Si cambia, lo publicaremos aquí con la fecha nueva y te avisaremos.</p>
 
@@ -114,7 +114,7 @@
 <li>Tu <strong>diario privado</strong>.</li>
 <li>Tus <strong>fotos de progreso</strong> y tu foto de perfil.</li>
 <li>Las reglas de <strong>Enfócate</strong> (las apps que eliges bloquear, que maneja Tiempo en pantalla de Apple; FICAT no puede ver cuáles son).</li>
-<li>Lo que FICAT lee de <strong>Salud del iPhone</strong>, salvo el resumen que tú decidas compartir con tu especialista (sección 7.4).</li>
+<li>Lo que FICAT lee de <strong>Salud del iPhone</strong>, salvo los pasos y el sueño que tú decidas compartir con tu especialista en Mi seguimiento (sección 7.4).</li>
 </ul>
 <p>Nada de esto va a tu respaldo ni a nuestro servidor, y nadie de FICAT lo puede ver. Si borras la app o tocas "Borrar todos mis datos", desaparece y no lo podemos recuperar. Mi ciclo y el diario se pueden proteger con un código o con Face ID.</p>
 
@@ -165,16 +165,17 @@
 <li>Escribirte y leer tus mensajes en FICAT.</li>
 <li>Registrar tus medidas (peso, circunferencias, pliegues y porcentaje de grasa).</li>
 <li>Mandarte cuestionarios y ver tus respuestas.</li>
-<li>Sugerirte hábitos generales.</li>
+<li>Sugerirte hábitos generales y mandarte <strong>indicaciones</strong> que esa persona escribe (un hábito o, solo nutrición o medicina con cédula verificada, un suplemento), con horario. Te llegan como “Indicado por tu especialista”: tú decides si las aceptas, y si las aceptas se vuelven un hábito con recordatorio en tu teléfono. FICAT no sugiere suplementos ni cantidades, no revisa esas indicaciones y no recibe comisión por ellas: son responsabilidad de tu especialista.</li>
 <li>Registrar tus alergias, intolerancias y alimentos que no te gustan.</li>
 <li>Ver la última fecha en que abriste tu plan.</li>
 <li><strong>Solo nutrición o medicina:</strong> subir tu plan de alimentación y ver lo que marcas que comiste.</li>
 </ul>
 <h3>7.3 Qué no ve tu especialista</h3>
-<p>Tus entrenos, hábitos, pasos, sueño, Mi ciclo ni tu diario (salvo lo que actives en 7.4), ni si te atienden otras personas profesionales (salvo que tú lo actives).</p>
+<p>Tu peso, medidas que registras tú, sueño, pasos, entrenos y hábitos, salvo lo que actives en “Mi seguimiento” (7.4). <strong>Nunca</strong> ve Mi ciclo ni tu diario: no hay forma de compartirlos desde FICAT. Tampoco ve si te atienden otras personas profesionales, salvo que tú lo actives.</p>
 <h3>7.4 Permisos aparte (vienen apagados)</h3>
 <ul>
-<li><strong>Compartir mi resumen de actividad:</strong> días entrenados, pasos y horas de sueño promedio de 14 días (pueden venir de Salud del iPhone) y racha de hábitos. Nunca el detalle, Mi ciclo ni el diario. Si lo apagas, se borra lo que ya se había subido.</li>
+<li><strong>Mi seguimiento</strong> (Nutrición › Mi plan › Mi seguimiento): un interruptor por cada dato, todos apagados al empezar: <strong>peso</strong>, <strong>medidas</strong> (circunferencias y porcentaje de grasa que registras tú), <strong>sueño</strong> (horas por noche), <strong>pasos</strong> (los dos pueden venir de Salud del iPhone), <strong>entrenos</strong> (días entrenados, series por músculo, kilos movidos, récords y cardio, sin notas) y <strong>hábitos</strong> (cuántos cumples al día y si cumples las indicaciones de tu especialista). Al encender cada uno das tu consentimiento expreso para que guardemos ese dato, por día, hasta 365 días, y se lo mostremos <strong>solo</strong> a ese especialista, en gráficas y en un resumen antes de tu cita, para darte seguimiento. Nunca se usa para publicidad ni se vende. Si apagas un interruptor, borramos de nuestro servidor lo que ya se había subido de ese dato. Mi ciclo y el diario no están en la lista.</li>
+<li><strong>Compartir mi resumen de actividad</strong> (permiso anterior, ya no se ofrece a nadie nuevo): días entrenados, pasos y horas de sueño promedio de 14 días y racha de hábitos. Quien lo tiene activo puede apagarlo en Mi seguimiento; al apagarlo se borra lo que ya se había subido.</li>
 <li><strong>Que mis otros especialistas sepan que me atiende [profesión]:</strong> solo ven el nombre de la profesión.</li>
 </ul>
 <h3>7.5 Quién responde por qué</h3>
@@ -187,7 +188,7 @@
 <li>FICAT solo lee un mensaje si alguien lo reporta, para revisarlo.</li>
 </ul>
 <h3>7.6 Si te desvinculas</h3>
-<p>Se borra de nuestro servidor y de tu teléfono lo que compartían por la app: plan, versiones, citas, mensajes, medidas, cuestionarios, hábitos sugeridos, marcas y tu resumen. Excepciones:</p>
+<p>Se borra de nuestro servidor y de tu teléfono lo que compartían por la app: plan, versiones, citas, mensajes, medidas, cuestionarios, hábitos sugeridos, indicaciones, marcas, tu resumen y tu seguimiento. Excepciones:</p>
 <ol type="a">
 <li>La <strong>ficha y las notas profesionales</strong> que tu especialista haya hecho en su expediente se quedan con esa persona, porque la norma de expediente clínico (NOM-004-SSA3-2012) le pide conservarlas. Para corregirlas o borrarlas, pídeselo a tu especialista.</li>
 <li>Si alguien reportó un mensaje, guardamos una copia hasta 12 meses después de revisarlo.</li>
@@ -306,6 +307,7 @@
 
 <h2 id="cambios">17. Cambios a este aviso</h2>
 <p>Si cambiamos este aviso, lo publicaremos en esta página y en la app (Cuenta › Privacidad y datos › Aviso de privacidad) con la fecha nueva. Si el cambio es importante, por ejemplo una finalidad nueva o un nuevo tipo de dato sensible, te lo avisaremos dentro de la app y, cuando la ley lo pida, te volveremos a pedir tu consentimiento.</p>
+<p><strong>Versión 2.1 (11 de diciembre de 2026):</strong> agregamos “Mi seguimiento” (un permiso aparte por cada dato que quieras compartir con tu especialista) y las indicaciones del especialista (secciones 7.2 a 7.6). Lo nuevo se activa solo si tú lo enciendes en la app.</p>
 
 <footer>FICAT · San Pedro Garza García y Monterrey, Nuevo León, México · <a href="terminos.html">Términos de uso</a> · <a href="especialistas.html">Términos para especialistas</a> · <a href="https://wa.me/528261594377">WhatsApp</a></footer>
 </main>
