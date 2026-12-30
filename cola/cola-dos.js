@@ -17,6 +17,9 @@
   const EXTRA = ' Sin vasos, tazas ni bebidas que no estén en la receta.' + (C.huevo ? ' El huevo debe verse exactamente como en las imágenes de referencia adjuntas. De las referencias copia solo el huevo, no el plato, el mantel ni el fondo.' : '');
   const texto = q => { let t = q.p; if (C.huevo) { const a = t.indexOf('Si se ve huevo:'), b = t.indexOf('Si lleva pan de caja'); if (a > 0 && b > a) t = t.slice(0, a) + t.slice(b); } return t + EXTRA; };
   const sl = ms => new Promise(r => setTimeout(r, ms));
+  // 30 dic: la única prueba fiable de que una foto arrancó es la respuesta del servidor a POST /fnf/jobs/v2/<modelo>:
+  // 200 = arrancó; 429 = rechazada (demasiadas a la vez), se espera y se reintenta la MISMA (no duplica).
+  if (!window.__fcJobs) { window.__fcJobs = []; const of = window.fetch; window.fetch = async function (u, o) { const r = await of.apply(this, arguments); try { const url = String((u && u.url) || u); const m = (o && o.method) || (u && u.method) || 'GET'; if (m === 'POST' && /\/fnf\/jobs\/v2\//.test(url)) window.__fcJobs.push(r.status); } catch (e) {} return r; }; }
   const P = window.__fc = window.__fc || { parar: false };
   P.max = P.max || 2;
   P.log = JSON.parse(localStorage.getItem(KL) || '[]');
@@ -47,7 +50,7 @@
     if (!P.Q) P.Q = await fetch(COLA).then(r => r.json());          // [{id, p}]
     P.estado = 'corriendo';
     while (P.i < P.Q.length && !P.parar) {
-      if (esHuevo(P.Q[P.i]) !== !!C.huevo) { P.i++; localStorage.setItem(KI, P.i); continue; }
+      if (esHuevo(P.Q[P.i]) !== !!C.huevo || (C.saltar || []).includes(P.i)) { P.i++; localStorage.setItem(KI, P.i); continue; }
       const t0 = Date.now(); while (nProc() >= P.max && Date.now() - t0 < 600000) await sl(5000);   // máx. P.max fotos a la vez (2 desde 30 dic); hasta 10 min, luego ignora una ficha atorada
       if (P.parar) break;
       const base = nProc();
@@ -57,14 +60,18 @@
       const antes = nCab();
       setP(texto(P.Q[P.i])); await sl(1500);
       const antes2 = nCab();   // el cuadro del prompt también lo contiene
-      let hecho = false;
-      if (await esperaListo()) {
+      let hecho = false, rech = 0;
+      for (let intento = 0; intento < 40 && !hecho && !P.parar; intento++) {
+        if (!await esperaListo()) break;
+        const n0 = window.__fcJobs.length;
         boton().click();
-        const t1 = Date.now(); while (!(nProc() > base || nCab() > antes2) && Date.now() - t1 < 600000) await sl(2000);
-        hecho = nProc() > base || nCab() > antes2;
+        const t1 = Date.now(); while (window.__fcJobs.length === n0 && Date.now() - t1 < 60000) await sl(1000);
+        const st = window.__fcJobs[window.__fcJobs.length - 1];
+        if (window.__fcJobs.length > n0 && st >= 200 && st < 300) hecho = true;
+        else { rech++; await sl(20000); }   // 429 o sin respuesta: esperar y volver a intentar la misma
       }
       if (!hecho) { P.estado = 'ALTO: no arrancó la foto ' + P.i + ' (' + P.Q[P.i].id + ')'; break; }
-      P.log.push([P.i, P.Q[P.i].id, Date.now()]); P.i++;
+      P.log.push([P.i, P.Q[P.i].id, Date.now(), rech]); P.i++;
       localStorage.setItem(KI, P.i); localStorage.setItem(KL, JSON.stringify(P.log.slice(-2000)));
       await sl(4000);
     }
