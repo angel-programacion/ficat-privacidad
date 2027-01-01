@@ -11,7 +11,7 @@
 // huevo:true hace solo las recetas con huevo o claras; huevo:false solo las demás. Cada pestaña guarda su avance aparte.
 (() => {
   const C = window.__fcCfg; if (!C) { console.log('falta __fcCfg'); return; }
-  const COLA = 'https://cdn.jsdelivr.net/gh/angel-programacion/ficat-privacidad@2baead3/cola/cola-restante.json';
+  const COLA = 'https://cdn.jsdelivr.net/gh/angel-programacion/ficat-privacidad@bfff1cb/cola/cola-restante.json';
   const KI = 'ficatCola_i_' + C.tag, KL = 'ficatCola_log_' + C.tag;
   const esHuevo = q => /huevo|clara/.test(q.id) || /Lleva exactamente:[^.]*\b(huevo|clara)/i.test(q.p);
   const EXTRA = ' Sin vasos, tazas ni bebidas que no estén en la receta.' + (C.huevo ? ' El huevo debe verse exactamente como en las imágenes de referencia adjuntas. De las referencias copia solo el huevo, no el plato, el mantel ni el fondo.' : '');
